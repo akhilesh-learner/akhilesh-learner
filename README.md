@@ -97,31 +97,6 @@
 
 ---
 
-## 🐍 Contribution Snake
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/akhilesh-learner/akhilesh-learner/output/github-contribution-grid-snake-dark.svg" alt="Contribution snake animation" />
-
-</div>
-
----
-
-## 🚀 Featured Projects
-
-<div align="center">
-<a href="https://github.com/akhilesh-learner/AutoScope_Car_prediction">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=akhilesh-learner&repo=REPLACE_WITH_PROJECT_1&theme=tokyonight&hide_border=true" alt="Featured Project 1" />
-</a>
-
-<a href="https://github.com/akhilesh-learner/Small-Office-Home-Office-SOHO-network-design">
-  <img src="https://github.com/akhilesh-learner/Small-Office-Home-Office-SOHO-network-design"/>
-</a>
-
-</div>
-
----
-
 ## 📬 Connect With Me
 
 <div align="center">

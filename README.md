@@ -69,32 +69,6 @@
 
 ---
 
-## 🔥 Contribution Streak
-
-<div align="center">
-
-<a href="https://github.com/akhilesh-learner">
-  <img src="https://streak-stats.demolab.com/?user=akhilesh-learner&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
-</a>
-
-</div>
-
----
-
-## 📈 Contribution Activity
-
-<div align="center">
-
-<!-- Native GitHub contribution graph animation.
-     Enable the GitHub Actions workflow described below
-     to generate and commit this file. -->
-
-<img src="profile-3d-contrib/profile-night-view.svg" alt="GitHub contribution activity visualization" width="100%" />
-
-</div>
-
----
-
 ## 📬 Connect With Me
 
 <div align="center">

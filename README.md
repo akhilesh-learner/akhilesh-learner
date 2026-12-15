@@ -9,7 +9,7 @@
 
 # Hey there, I'm Akhilesh 👋
 
-### Learning Data Science & ML | Exploring Cyber Security | my Projects hub
+### Learning AL & Data Science | Exploring Cyber Security | My Projects hub
 
 <p>
   <a href="https://github.com/akhilesh-learner">
@@ -28,11 +28,9 @@
 
 ## 👨‍💻 About Me
 
-- 🎓 I'm a student learning Machine Learning, Artificial Intelligence, and Cybersecurity.
+- 🎓 I'm a student learning AI and Data Science and also Exploring Cybersecurity.
 - 🤖 Exploring ML algorithms, data science, and AI-driven solutions to real-world problems.
-- 🔐 Interested in ethical hacking, network security, and understanding cybersecurity threats.
-- 💻 Continuously improving my programming and problem-solving skills through hands-on projects.
-- 🚀 Always eager to learn new technologies, build innovative projects, and contribute to the tech community.
+- 🚀 Building projects on every technologies to strengthen practical knowledge also.
 
 > 💡 Many more interesting projects to come soon!
 
